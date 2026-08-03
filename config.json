@@ -1,0 +1,19 @@
+{
+    "DB_CONFIG": {
+        "driver": "ODBC Driver 17 for SQL Server",
+        "server": "DESKTOP-51CCNNB",
+        "database": "data_craw_website",
+        "table": "dongnaitw_data"
+    },
+    "EXCLUDE_LIST": [
+        "chi nhánh",
+        "văn phòng đại diện",
+        "cửa hàng",
+        "địa điểm kinh doanh",
+        "xưởng sản xuất"
+    ],
+    "TARGET_KEYWORDS": [
+        "dệt may"
+    ],
+    "TARGET_URL": "https://dongnaitw.com/vi/hoi-vien"
+}

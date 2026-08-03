@@ -1,0 +1,33 @@
+pandas
+playwright
+playwright-stealth
+SQLAlchemy
+pyodbc
+openpyxl
+beautifulsoup4
+selenium
+webdriver-manager
+requests
+
+
+# Chạy các lệnh này để cài đặt các thư viện cần thiết
+#1. pip install -r requirements.txt
+#2. playwright install
+
+# Pass SQL Server
+# User: sa   |   Pass: Abcd12345!
+
+# xoá bảng
+# DROP TABLE [trangvang_data]    
+# DROP TABLE [masothue_data]  
+
+# Chạy các lệnh sau để quét data trang masothue.com
+#1. python masothue\masothue_to_sql.py
+#2. python masothue\auto_deep.py
+#3. python masothue\masothue_export_excel.py
+
+# Chạy các lệnh sau để quét data trang trangvangvietnam.com
+#1. python trangvang\trangvang_to_sql.py
+#2. python trangvang\trangvang_export_excel.py
+
+
