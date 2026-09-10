@@ -1,0 +1,5 @@
+Tôi có trang web: https://vwsa.org.vn/vn/list-member/0/0/ hình 1. hiện tại tôi muốn lấy thông tin tất các công ty .Các bước sẽ là:
+- vào trang thông tin chi tiết từng thành viên, ví dụ: công ty tên: CÔNG TY CỔ PHẦN TẬP ĐOÀN DABACO VIỆT NAM thì trang web chi tiết: https://vwsa.org.vn/vn/member/402/van-phong-dai-dien-korea-water-resources-corporation-tai-thanh-pho-ho-chi-minh.html (hình 2). trong đó sẽ có các thông tin: Tên công ty (ở đầu trang), Mã số thuế, Địa chỉ, Người đại diện, Điện thoại(hoặc SDT người đại diện), Người liên hệ, Fax(gom chung vào điện thoại với format(Điện thoại người đại diện - người liên hệ - Fax)), Email( hoặc Email văn phòng), Website, Ngành nghề kinh doanh
+- Ở trang https://vda.org.vn/category/hoi-vien/ hình 1 có phân trang doanh nghiệp, hãy vào hêt tất cả trang để lấy đủ các thanh viên nhé.
+- Không được lấy thông tin: website, điện thoại, email của hiêp hội để thay cho doanh nghiệp nhé.
+Hãy dựa vào yêu cầu của tôi rồi chỉnh sửa lại code python ở trên để có thể lấy hết data khách. Nhớ hãy giữ lại những phần tối ưu từ code python trước đó nhé 
