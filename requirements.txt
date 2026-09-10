@@ -17,17 +17,12 @@ requests
 # Pass SQL Server
 # User: sa   |   Pass: Abcd12345!
 
-# xoá bảng
-# DROP TABLE [trangvang_data]    
-# DROP TABLE [masothue_data]  
+# xoá bảng  
+# DROP TABLE [cbah_data]  
 
-# Chạy các lệnh sau để quét data trang masothue.com
-#1. python masothue\masothue_to_sql.py
-#2. python masothue\auto_deep.py
-#3. python masothue\masothue_export_excel.py
-
-# Chạy các lệnh sau để quét data trang trangvangvietnam.com
-#1. python trangvang\trangvang_to_sql.py
-#2. python trangvang\trangvang_export_excel.py
+# Chạy các lệnh sau để quét data trang cbah.org
+#1. python cbah_to_sql.py
+#2. python auto_deep.py
+#3. python cbah_export_excel.py
 
 

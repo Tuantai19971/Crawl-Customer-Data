@@ -89,13 +89,13 @@ class CrawlerApp:
         frame_actions.pack(fill="x", pady=10)
 
         # Sử dụng grid để bố trí các nút lớn
-        btn_scrape = tk.Button(frame_actions, text="1. LẤY DATA (dongnaitw_to_sql.py)", bg="#4CAF50", fg="white", font=('Arial', 10, 'bold'), height=2, command=lambda: self.run_script('dongnaitw_to_sql.py'))
+        btn_scrape = tk.Button(frame_actions, text="1. LẤY DATA (vicofa_to_sql.py)", bg="#4CAF50", fg="white", font=('Arial', 10, 'bold'), height=2, command=lambda: self.run_script('vicofa_to_sql.py'))
         btn_scrape.pack(fill="x", padx=10, pady=5)
 
         btn_deep = tk.Button(frame_actions, text="2. CHẠY DEEP SEARCH (auto_deep.py)", bg="#2196F3", fg="white", font=('Arial', 10, 'bold'), height=2, command=lambda: self.run_script('auto_deep.py'))
         btn_deep.pack(fill="x", padx=10, pady=5)
 
-        btn_export = tk.Button(frame_actions, text="3. XUẤT EXCEL (dongnaitw_export_excel.py)", bg="#FF9800", fg="white", font=('Arial', 10, 'bold'), height=2, command=lambda: self.run_script('dongnaitw_export_excel.py'))
+        btn_export = tk.Button(frame_actions, text="3. XUẤT EXCEL (vicofa_export_excel.py)", bg="#FF9800", fg="white", font=('Arial', 10, 'bold'), height=2, command=lambda: self.run_script('vicofa_export_excel.py'))
         btn_export.pack(fill="x", padx=10, pady=5)
 
     def run_script(self, script_name):

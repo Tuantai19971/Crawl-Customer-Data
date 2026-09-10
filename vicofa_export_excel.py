@@ -7,6 +7,7 @@ from openpyxl import load_workbook
 from openpyxl.utils.dataframe import dataframe_to_rows
 import numpy as np
 import json
+import os
 
 # ==================== Cấu hình cơ sở dữ liệu ====================
 try:
@@ -78,10 +79,17 @@ def export_data_to_excel():
         mapped_df['email'] = df['emails'] if 'emails' in df.columns else ""
         mapped_df['website'] = df['website'] if 'website' in df.columns else ""
         mapped_df['description'] = df['nganh_nghe'] if 'nganh_nghe' in df.columns else ""
+        mapped_df['industry'] = df['industry'] if 'industry' in df.columns else ""
+        # Mapping cột Trạng thái (0: Ngưng hoạt động, 1: Đang hoạt động)
+        if 'trang_thai' in df.columns:
+            mapped_df['status'] = df['trang_thai'].apply(
+                lambda x: "Đang hoạt động" if str(x) == "1" else ("Ngưng hoạt động" if str(x) == "0" else "")
+            )
+        else:
+            mapped_df['status'] = "Đang hoạt động"
         
         # Gán giá trị mặc định
-        mapped_df['source'] = "masothue.com"
-        mapped_df['industry'] = ""
+        mapped_df['source'] = "vicofa.org.vn"
         
         # Xử lý cắt City và Country bằng hàm lambda
         mapped_df[['city', 'country']] = mapped_df.apply(
@@ -95,14 +103,16 @@ def export_data_to_excel():
         # (Nếu thứ tự cột trong file mẫu.xlsx khác, bạn hãy đảo vị trí các chữ trong mảng này nhé)
         columns_order = [
             'name', 'address', 'phone', 'email', 'website', 
-            'description', 'source', 'industry', 'city', 'country'
+            'description', 'source', 'industry', 'city', 'country', 'status'
         ]
         mapped_df = mapped_df[columns_order]
 
         # 3. Mở file mẫu.xlsx và chèn dữ liệu
+        current_file_name = os.path.basename(__file__)
+        prefix = current_file_name.split("_")[0]
         template_file = "mẫu.xlsx"
         timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-        output_file = f"Export/Du_Lieu_Dongnaitw_{timestamp}.xlsx"
+        output_file = f"Export/{prefix}_{timestamp}.xlsx"
         
         if not os.path.exists(template_file):
             print(f"❌ LỖI: Không tìm thấy file '{template_file}' trong thư mục hiện tại!")
